@@ -1,0 +1,6 @@
+{
+  "name": "Hellen Passos — Cirurgiã-dentista em Aracaju/SE",
+  "description": "Atendimento odontológico individualizado em Aracaju/SE: clareamento dental, facetas em resina e primeira consulta gratuita pelo WhatsApp com a Dra. Hellen Passos (CRO-SE 4465).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
